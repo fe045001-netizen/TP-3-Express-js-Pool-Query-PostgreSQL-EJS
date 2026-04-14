@@ -13,9 +13,13 @@ Ce projet est une application web CRUD développée avec **Node.js, Express.js, 
 
 ## Fonctionnalités
 Ajouter un contact
+
 Afficher les contacts
+
 Modifier un contact
+
 Supprimer un contact
+
 Gestion des erreurs serveur
 
 ## Demo
